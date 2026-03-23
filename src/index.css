@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Raleway:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  color: #747474;
+}
+
+p {
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  color: #747474;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Raleway', Arial, Helvetica, sans-serif;
+}
