@@ -1,13 +1,17 @@
-# RCBCC Static Portfolio (Vite+ + React + TS)
+# RCBCC Static Portfolio
 
-Static React implementation of the Redeemer&apos;s Covenant Baptist Church of Cebu homepage ([rcbcc.net](http://rcbcc.net/)) built with Vite+, TypeScript, and Tailwind CSS, with a focus on semantic HTML, accessibility, and performance.
+Static React implementation of the Redeemer&apos;s Covenant Baptist Church of Cebu homepage ([rcbcc.net](http://rcbcc.net/)) built with Vite+, React 19, TypeScript, and Tailwind CSS, with a focus on semantic HTML, accessibility, and performance.
 
 ## Tech stack
 
-- Vite+ with React + TypeScript
+- Vite+ (`vite-plus`)
 - React 19
+- TypeScript 5
 - Tailwind CSS 3
+- PostCSS + Autoprefixer
+- `@vitejs/plugin-react`
 - Oxc via Vite+ (`vp check`, `vp lint`, `vp fmt`)
+- pnpm (`packageManager: pnpm@9.15.4`)
 
 ## Getting started
 
@@ -25,6 +29,17 @@ vp dev
 ```
 
 Then open `http://localhost:5173` in your browser.
+
+## Available commands
+
+```bash
+vp dev
+vp build
+vp preview
+vp check
+vp lint
+vp fmt --check
+```
 
 ## Project structure
 
@@ -59,4 +74,3 @@ vp fmt --check
 ```
 
 Configuration lives in `vite.config.ts`, including the `fmt` and `lint` blocks used by Vite+.
-# rcbcc-portfolio
