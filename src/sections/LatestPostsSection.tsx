@@ -1,34 +1,11 @@
 import React from 'react';
-
-type Post = {
-  id: number;
-  title: string;
-  dateLabel: string;
-  meta: string;
-};
-
-const posts: Post[] = [
-  {
-    id: 1,
-    title: 'Biblical Spirituality',
-    dateLabel: 'November 25th, 2017',
-    meta: '0 Comments',
-  },
-  {
-    id: 2,
-    title: 'Behold the Crucified Messiah',
-    dateLabel: 'November 25th, 2017',
-    meta: '0 Comments',
-  },
-  {
-    id: 3,
-    title: 'Inter-church Relationship',
-    dateLabel: 'March 19th, 2018',
-    meta: '0 Comments',
-  },
-];
+import { Link } from 'react-router-dom';
+import { articles } from '../data/articles';
+import { formatArticleDate } from '../utils/articles';
 
 export const LatestPostsSection: React.FC = () => {
+  const posts = articles.slice(0, 3);
+
   return (
     <section id="resources" aria-labelledby="latest-posts-heading" className="bg-slate-50 py-12">
       <div className="mx-auto max-w-5xl px-4 md:px-6">
@@ -46,26 +23,25 @@ export const LatestPostsSection: React.FC = () => {
             >
               <header>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-500">
-                  admin
+                  {post.author}
                 </p>
                 <h3 className="mt-3 text-sm font-semibold tracking-tight text-slate-900">
-                  {post.title}
+                  <Link to={post.path} className="hover:text-primary">
+                    {post.title}
+                  </Link>
                 </h3>
               </header>
               <footer className="mt-4 text-xs text-slate-500">
-                <p>{post.dateLabel}</p>
-                <p>{post.meta}</p>
+                <p>{formatArticleDate(post.publishedAt)}</p>
+                <p>{post.categories.join(', ')}</p>
               </footer>
             </article>
           ))}
         </div>
         <div className="mt-6">
-          <button
-            type="button"
-            className="text-sm font-semibold text-primary underline-offset-4 hover:underline"
-          >
+          <Link to="/articles" className="text-sm font-semibold text-primary underline-offset-4 hover:underline">
             View all posts
-          </button>
+          </Link>
         </div>
       </div>
     </section>

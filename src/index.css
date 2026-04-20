@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Raleway:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Raleway:wght@200;300;400;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -21,4 +21,40 @@ h4,
 h5,
 h6 {
   font-family: 'Raleway', Arial, Helvetica, sans-serif;
+}
+
+.article-content h1,
+.article-content h2,
+.article-content h3,
+.article-content h4 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.8rem;
+  font-family: 'Raleway', Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #1f2937;
+}
+
+.article-content p {
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.article-content ul,
+.article-content ol {
+  margin: 1rem 0 1.2rem 1.25rem;
+}
+
+.article-content blockquote {
+  margin: 1.4rem 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-left: 4px solid #b22222;
+  color: #334155;
+  font-style: italic;
+}
+
+.article-content img {
+  width: 100%;
+  height: auto;
+  margin: 1rem 0;
 }

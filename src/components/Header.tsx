@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { media } from '../config/media';
 
 export const Header: React.FC = () => {
@@ -21,14 +22,14 @@ export const Header: React.FC = () => {
         <nav className="mt-6 border-t border-slate-200 pt-3" aria-label="Main navigation">
           <ul className="flex justify-center gap-10 text-[11px] font-semibold uppercase tracking-[0.35em] text-slate-500 pb-4">
             <li>
-              <a href="#top" className="border-b-2 border-primary pb-1 text-primary">
+              <Link to="/" className="border-b-2 border-primary pb-1 text-primary">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#resources" className="pb-1 hover:text-slate-700">
+              <Link to="/articles" className="pb-1 hover:text-slate-700">
                 Resources
-              </a>
+              </Link>
             </li>
             <li>
               <a href="#sermons" className="pb-1 hover:text-slate-700">
